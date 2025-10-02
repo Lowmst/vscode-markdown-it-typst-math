@@ -14,7 +14,7 @@
   "contributes": {
     "markdown.markdownItPlugins": true,
     "markdown.previewStyles": [
-      "src/style.css"
+      "./style.css"
     ],
     "configuration": {
       "title": "Markdown Typst Math",
